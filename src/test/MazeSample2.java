@@ -59,6 +59,8 @@ public class MazeSample2 extends JFrame
             timer = new javax.swing.Timer(100, this);
 
             newMaze();
+
+			
         }
 		// 新しい迷路を作ってスタートに戻す
 		void newMaze()
