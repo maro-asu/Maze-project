@@ -1,0 +1,2 @@
+VS Codeで開いているGitHubリポジトリを、Windowsのファイルエクスプローラーで開く
+explorer.exe .
